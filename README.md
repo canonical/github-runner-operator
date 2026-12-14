@@ -4,7 +4,7 @@
 > [!WARNING]
 > **Deprecated — development has stopped**
 >
-> Development of `github-runner-operator` has stopped.
+> Development of [github-runner](https://charmhub.io/github-runner) has stopped.
 > We recommend using `github-runner-garm` as the replacement.
 > Its source code is maintained in
 > [canonical/github-runner-operators](https://github.com/canonical/github-runner-operators).
